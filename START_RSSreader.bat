@@ -1,8 +1,8 @@
 @echo off
-REM VERSION=2
+REM VERSION=3
 REM https://github.com/ageorge95/ag95_repo_base
 
 TITLE pyAggregatedRssFeedReader GUI
 call activate.bat
-python main.py
+python -m pyAggregatedRssFeedReader.main
 pause
